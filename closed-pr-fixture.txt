@@ -1,0 +1,1 @@
+Closed PR fixture for tower-services integration tests.
