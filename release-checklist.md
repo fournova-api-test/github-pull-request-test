@@ -11,6 +11,6 @@
 
 ## After tagging
 
-- [ ] Announce the release in #releases
+- [ ] Announce the release in the team channel
 - [ ] Close the milestone
 - [ ] Move open issues to the next milestone
